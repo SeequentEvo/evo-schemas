@@ -1,7 +1,6 @@
 {
   "schema": "/objects/non-parametric-continuous-cumulative-distribution/1.2.0/non-parametric-continuous-cumulative-distribution.schema.json",
   "name": "Example non parametric continuous cumulative distribution",
-  "uuid": "00000000-0000-0000-0000-000000000000",
   "bounding_box": {
     "min_y": 0,
     "max_y": 10,

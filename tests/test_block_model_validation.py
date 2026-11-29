@@ -10,6 +10,7 @@
 #  limitations under the License.
 
 import json
+import uuid
 from pathlib import Path
 
 import pytest
@@ -42,4 +43,6 @@ def test_fixture_index_is_complete():
 def test_block_model_validation(filename, expected, validator):
     with (FIXTURES / "payloads" / filename).open(encoding="utf-8") as file:
         payload = json.load(file)
+    if "uuid" not in payload:
+        payload["uuid"] = str(uuid.uuid4())
     assert_expected_error(list(validator.iter_errors(payload)), expected)

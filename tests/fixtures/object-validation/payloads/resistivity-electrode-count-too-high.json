@@ -1,7 +1,6 @@
 {
   "schema": "/objects/resistivity-ip/1.1.0/resistivity-ip.schema.json",
   "name": "Example of a Resistivity-IP object",
-  "uuid": "00000000-0000-0000-0000-000000000000",
   "bounding_box": {
     "min_y": 0,
     "max_y": 10,

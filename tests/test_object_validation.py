@@ -9,6 +9,7 @@
 #  See the License for the specific language governing permissions and
 #  limitations under the License.
 
+import uuid
 from functools import lru_cache
 from pathlib import Path
 
@@ -41,6 +42,8 @@ def test_fixture_index_is_complete():
 @pytest.mark.parametrize("filename, case", CASES.items(), ids=CASES.keys())
 def test_object_validation(filename, case):
     payload = json_file_to_dict(FIXTURES / "payloads" / filename)
+    if "uuid" not in payload:
+        payload["uuid"] = str(uuid.uuid4())
     assert payload["schema"] == case["schema"]
     errors = list(validator_for(case["schema"]).iter_errors(payload))
     assert_expected_error(errors, case["expected"])

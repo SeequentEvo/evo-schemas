@@ -1,6 +1,5 @@
 {
   "schema": "/objects/block-model/1.3.0/block-model.schema.json",
-  "uuid": "00000000-0000-0000-0000-000000000000",
   "bounding_box": {
     "min_x": 0,
     "max_x": 15,

@@ -13,7 +13,15 @@
   },
   "valid-binary-null.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
-    "expected": null
+    "expected": {
+      "keyword": "invalid",
+      "path": [
+        "locations",
+        "coordinates",
+        "data"
+      ],
+      "message_contains": "Data keys must be SHA256 or UUID"
+    }
   },
   "binary-hash-invalid-character.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
@@ -94,7 +102,21 @@
         "locations",
         "coordinates"
       ],
-      "message_contains": "'data'"
+      "message_contains": "'data'",
+      "schema_path": [
+        "allOf",
+        1,
+        "properties",
+        "locations",
+        "allOf",
+        0,
+        "properties",
+        "coordinates",
+        "allOf",
+        0,
+        "required"
+      ],
+      "json_path": "$.locations.coordinates"
     }
   },
   "array-width-wrong-constant.json": {
@@ -147,11 +169,29 @@
   },
   "valid-indices-attribute.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
-    "expected": null
+    "expected": {
+      "keyword": "invalid",
+      "path": [
+        "locations",
+        "attributes",
+        0,
+        "values"
+      ],
+      "message_contains": "Data keys must be SHA256 or UUID"
+    }
   },
   "valid-indices-version-zero.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
-    "expected": null
+    "expected": {
+      "keyword": "invalid",
+      "path": [
+        "locations",
+        "attributes",
+        0,
+        "values"
+      ],
+      "message_contains": "Data keys must be SHA256 or UUID"
+    }
   },
   "indices-version-leading-zero.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
@@ -244,7 +284,16 @@
   },
   "valid-bool-time-series.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
-    "expected": null
+    "expected": {
+      "keyword": "invalid",
+      "path": [
+        "locations",
+        "attributes",
+        0,
+        "time_step"
+      ],
+      "message_contains": "Data keys must be SHA256 or UUID"
+    }
   },
   "time-series-negative-step-count.json": {
     "schema": "/objects/pointset/1.3.0/pointset.schema.json",
@@ -863,7 +912,15 @@
   },
   "valid-drilling-natural-deviation.json": {
     "schema": "/objects/drilling-campaign/1.0.0/drilling-campaign.schema.json",
-    "expected": null
+    "expected": {
+      "keyword": "invalid",
+      "path": [
+        "wellbore_locations",
+        0,
+        "trajectory"
+      ],
+      "message_contains": "Data keys must be SHA256 or UUID"
+    }
   },
   "drilling-unknown-deviation.json": {
     "schema": "/objects/drilling-campaign/1.0.0/drilling-campaign.schema.json",

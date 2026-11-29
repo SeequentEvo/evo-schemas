@@ -1,7 +1,6 @@
 {
   "schema": "/objects/geological-model-meshes/2.2.0/geological-model-meshes.schema.json",
   "name": "Example geological meshes collection",
-  "uuid": "00000000-0000-0000-0000-000000000000",
   "bounding_box": {
     "min_x": 0,
     "max_x": 10,

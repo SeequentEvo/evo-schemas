@@ -1,7 +1,6 @@
 {
   "schema": "/objects/block-model/1.3.0/block-model.schema.json",
   "name": "Example Block Model",
-  "uuid": "00000000-0000-0000-0000-000000000000",
   "bounding_box": {
     "min_x": 0,
     "max_x": 15,
@@ -37,7 +36,7 @@
       "name": "grade",
       "key": "grade-key",
       "attribute_type": "Float32",
-      "block_model_column_uuid": "00000000-0000-0000-0000-000000000003",
+      "block_model_column_uuid": "00000000-0000-0000-0000-000000000001",
       "attribute_description": {
         "discipline": 1,
         "type": "Gold"
