@@ -1,5 +1,5 @@
 ---
-seoTitle: local-ellipsoids Object for Evo Schemas | Seequent Developer Portal
+seoTitle: local-ellipsoids Object for Evo Schemas
 description: Review the local ellipsoids object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

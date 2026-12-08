@@ -1,5 +1,5 @@
 ---
-seoTitle: data-table Component for Evo Schemas | Seequent Developer Portal
+seoTitle: data-table Component for Evo Schemas
 description: Review the data table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

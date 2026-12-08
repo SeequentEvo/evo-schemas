@@ -1,5 +1,5 @@
 ---
-seoTitle: index-array-1 Element for Evo Schemas | Seequent Developer Portal
+seoTitle: index-array-1 Element for Evo Schemas
 description: Review the index array 1 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

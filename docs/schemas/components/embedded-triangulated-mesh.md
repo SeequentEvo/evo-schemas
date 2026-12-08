@@ -1,5 +1,5 @@
 ---
-seoTitle: embedded-triangulated-mesh Component for Evo Schemas | Seequent Developer Portal
+seoTitle: embedded-triangulated-mesh Component for Evo Schemas
 description: Review the embedded triangulated mesh component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

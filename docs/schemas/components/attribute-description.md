@@ -1,5 +1,5 @@
 ---
-seoTitle: attribute-description Component for Evo Schemas | Seequent Developer Portal
+seoTitle: attribute-description Component for Evo Schemas
 description: Review the attribute description component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

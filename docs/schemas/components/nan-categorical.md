@@ -1,5 +1,5 @@
 ---
-seoTitle: nan-categorical Component for Evo Schemas | Seequent Developer Portal
+seoTitle: nan-categorical Component for Evo Schemas
 description: Review the nan categorical component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

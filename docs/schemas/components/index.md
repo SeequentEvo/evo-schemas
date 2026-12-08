@@ -1,5 +1,5 @@
 ---
-seoTitle: Component Evo Schemas for Geoscience Objects | Seequent Developer Portal
+seoTitle: Component Evo Schemas for Geoscience Objects
 description: Explore Geoscience Objects components schemas for Seequent Evo, supporting consistent data structures and reliable workflows.
 ---
 

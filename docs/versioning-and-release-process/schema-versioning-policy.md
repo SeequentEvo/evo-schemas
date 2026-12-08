@@ -1,5 +1,5 @@
 ---
-seoTitle: Schema Versioning Policy Versioning And Release Process for Geoscience Objects | Seequent Developer Portal
+seoTitle: Schema Versioning Policy Versioning And Release Process for Geoscience Objects
 description: Review schema versioning policy for Geoscience Objects, including versioning practices that support reliable Seequent Evo data workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: resistivity-ip Object for Evo Schemas | Seequent Developer Portal
+seoTitle: resistivity-ip Object for Evo Schemas
 description: Review the resistivity IP object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

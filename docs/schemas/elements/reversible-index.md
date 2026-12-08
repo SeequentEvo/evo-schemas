@@ -1,5 +1,5 @@
 ---
-seoTitle: reversible-index Element for Evo Schemas | Seequent Developer Portal
+seoTitle: reversible-index Element for Evo Schemas
 description: Review the reversible index element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

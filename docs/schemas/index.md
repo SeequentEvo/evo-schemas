@@ -1,5 +1,5 @@
 ---
-seoTitle: Schemas for Geoscience Objects Data Structures | Seequent Developer Portal
+seoTitle: Schemas for Geoscience Objects Data Structures
 description: Explore Geoscience Objects schemas for Seequent Evo, with resources for consistent, trustworthy data structures and custom workflows.
 ---
 

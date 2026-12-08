@@ -1,5 +1,5 @@
 ---
-seoTitle: ellipsoid Component for Evo Schemas | Seequent Developer Portal
+seoTitle: ellipsoid Component for Evo Schemas
 description: Review the ellipsoid component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: variogram-gaussian-structure Component for Evo Schemas | Seequent Developer Portal
+seoTitle: variogram-gaussian-structure Component for Evo Schemas
 description: Review the variogram gaussian structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

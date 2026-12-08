@@ -1,5 +1,5 @@
 ---
-seoTitle: Cell Type Geometry Understanding Schemas for Geoscience Objects | Seequent Developer Portal
+seoTitle: Cell Type Geometry Understanding Schemas for Geoscience Objects
 description: Learn how cell type geometry works in Geoscience Objects schemas, with guidance for trusted Seequent Evo data workflows.
 ---
 

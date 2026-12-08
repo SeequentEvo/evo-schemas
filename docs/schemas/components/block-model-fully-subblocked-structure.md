@@ -1,5 +1,5 @@
 ---
-seoTitle: block-model-fully-subblocked-structure Component for Evo Schemas | Seequent Developer Portal
+seoTitle: block-model-fully-subblocked-structure Component for Evo Schemas
 description: Review the block model fully subblocked structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

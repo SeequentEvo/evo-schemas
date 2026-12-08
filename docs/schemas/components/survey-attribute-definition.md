@@ -1,5 +1,5 @@
 ---
-seoTitle: survey-attribute-definition Component for Evo Schemas | Seequent Developer Portal
+seoTitle: survey-attribute-definition Component for Evo Schemas
 description: Review the survey attribute definition component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

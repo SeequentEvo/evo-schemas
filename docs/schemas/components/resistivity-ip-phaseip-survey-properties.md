@@ -1,5 +1,5 @@
 ---
-seoTitle: resistivity-ip-phaseip-survey-properties Component for Evo Schemas | Seequent Developer Portal
+seoTitle: resistivity-ip-phaseip-survey-properties Component for Evo Schemas
 description: Review the resistivity IP phaseip survey properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

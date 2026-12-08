@@ -1,5 +1,5 @@
 ---
-seoTitle: block-model-variable-octree-structure Component for Evo Schemas | Seequent Developer Portal
+seoTitle: block-model-variable-octree-structure Component for Evo Schemas
 description: Review the block model variable octree structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

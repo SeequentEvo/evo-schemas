@@ -1,5 +1,5 @@
 ---
-seoTitle: from-to Component for Evo Schemas | Seequent Developer Portal
+seoTitle: from-to Component for Evo Schemas
 description: Review the from to component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

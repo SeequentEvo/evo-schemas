@@ -1,5 +1,5 @@
 ---
-seoTitle: surface-mesh Component for Evo Schemas | Seequent Developer Portal
+seoTitle: surface-mesh Component for Evo Schemas
 description: Review the surface mesh component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

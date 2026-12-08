@@ -1,5 +1,5 @@
 ---
-seoTitle: variogram-generalisedcauchy-structure Component for Evo Schemas | Seequent Developer Portal
+seoTitle: variogram-generalisedcauchy-structure Component for Evo Schemas
 description: Review the variogram generalisedcauchy structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

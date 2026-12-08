@@ -1,5 +1,5 @@
 ---
-seoTitle: continuous-time-series Component for Evo Schemas | Seequent Developer Portal
+seoTitle: continuous-time-series Component for Evo Schemas
 description: Review the continuous time series component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

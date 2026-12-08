@@ -1,5 +1,5 @@
 ---
-seoTitle: downhole-intervals Object for Evo Schemas | Seequent Developer Portal
+seoTitle: downhole-intervals Object for Evo Schemas
 description: Review the downhole intervals object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

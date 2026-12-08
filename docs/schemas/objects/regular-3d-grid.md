@@ -1,5 +1,5 @@
 ---
-seoTitle: regular-3d-grid Object for Evo Schemas | Seequent Developer Portal
+seoTitle: regular-3d-grid Object for Evo Schemas
 description: Review the regular 3d grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

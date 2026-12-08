@@ -1,5 +1,5 @@
 ---
-seoTitle: Understanding Parts Understanding Schemas for Geoscience Objects | Seequent Developer Portal
+seoTitle: Understanding Parts Understanding Schemas for Geoscience Objects
 description: Learn how parts works in Geoscience Objects schemas, with guidance for trusted Seequent Evo data workflows.
 ---
 

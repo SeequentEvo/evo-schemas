@@ -1,5 +1,5 @@
 ---
-seoTitle: bounding-box Component for Evo Schemas | Seequent Developer Portal
+seoTitle: bounding-box Component for Evo Schemas
 description: Review the bounding box component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

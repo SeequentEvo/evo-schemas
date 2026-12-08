@@ -1,5 +1,5 @@
 ---
-seoTitle: nan-continuous Component for Evo Schemas | Seequent Developer Portal
+seoTitle: nan-continuous Component for Evo Schemas
 description: Review the nan continuous component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

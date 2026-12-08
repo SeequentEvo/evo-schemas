@@ -1,5 +1,5 @@
 ---
-seoTitle: frequency-domain-electromagnetic Object for Evo Schemas | Seequent Developer Portal
+seoTitle: frequency-domain-electromagnetic Object for Evo Schemas
 description: Review the frequency domain electromagnetic object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

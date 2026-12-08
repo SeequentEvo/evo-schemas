@@ -1,5 +1,5 @@
 ---
-seoTitle: bool-array-1 Element for Evo Schemas | Seequent Developer Portal
+seoTitle: bool-array-1 Element for Evo Schemas
 description: Review the bool array 1 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

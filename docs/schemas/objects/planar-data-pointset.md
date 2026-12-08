@@ -1,5 +1,5 @@
 ---
-seoTitle: planar-data-pointset Object for Evo Schemas | Seequent Developer Portal
+seoTitle: planar-data-pointset Object for Evo Schemas
 description: Review the planar data pointset object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

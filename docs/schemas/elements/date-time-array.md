@@ -1,5 +1,5 @@
 ---
-seoTitle: date-time-array Element for Evo Schemas | Seequent Developer Portal
+seoTitle: date-time-array Element for Evo Schemas
 description: Review the date time array element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

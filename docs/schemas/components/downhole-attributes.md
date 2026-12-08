@@ -1,5 +1,5 @@
 ---
-seoTitle: downhole-attributes Component for Evo Schemas | Seequent Developer Portal
+seoTitle: downhole-attributes Component for Evo Schemas
 description: Review the downhole attributes component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

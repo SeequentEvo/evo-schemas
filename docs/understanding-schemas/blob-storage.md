@@ -1,5 +1,5 @@
 ---
-seoTitle: Blob Storage Understanding Schemas for Geoscience Objects | Seequent Developer Portal
+seoTitle: Blob Storage Understanding Schemas for Geoscience Objects
 description: Learn how blob storage works in Geoscience Objects schemas, with guidance for trusted Seequent Evo data workflows.
 ---
 

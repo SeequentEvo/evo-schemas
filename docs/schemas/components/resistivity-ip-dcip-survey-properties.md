@@ -1,5 +1,5 @@
 ---
-seoTitle: resistivity-ip-dcip-survey-properties Component for Evo Schemas | Seequent Developer Portal
+seoTitle: resistivity-ip-dcip-survey-properties Component for Evo Schemas
 description: Review the resistivity IP DCIP survey properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: survey-line Component for Evo Schemas | Seequent Developer Portal
+seoTitle: survey-line Component for Evo Schemas
 description: Review the survey line component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

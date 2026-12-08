@@ -1,5 +1,5 @@
 ---
-seoTitle: downhole-direction-vector Component for Evo Schemas | Seequent Developer Portal
+seoTitle: downhole-direction-vector Component for Evo Schemas
 description: Review the downhole direction vector component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

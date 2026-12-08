@@ -1,5 +1,5 @@
 ---
-seoTitle: unit Element for Evo Schemas | Seequent Developer Portal
+seoTitle: unit Element for Evo Schemas
 description: Review the unit element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

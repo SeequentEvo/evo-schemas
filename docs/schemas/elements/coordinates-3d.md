@@ -1,5 +1,5 @@
 ---
-seoTitle: coordinates-3d Element for Evo Schemas | Seequent Developer Portal
+seoTitle: coordinates-3d Element for Evo Schemas
 description: Review the coordinates 3d element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

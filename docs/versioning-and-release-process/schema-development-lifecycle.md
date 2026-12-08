@@ -1,5 +1,5 @@
 ---
-seoTitle: Schema Development Lifecycle Versioning And Release Process for Geoscience Objects | Seequent Developer Portal
+seoTitle: Schema Development Lifecycle Versioning And Release Process for Geoscience Objects
 description: Review schema development lifecycle for Geoscience Objects, including schema governance practices that support reliable Seequent Evo data workflows.
 ---
 

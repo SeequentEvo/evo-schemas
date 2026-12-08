@@ -1,5 +1,5 @@
 ---
-seoTitle: survey-collection Component for Evo Schemas | Seequent Developer Portal
+seoTitle: survey-collection Component for Evo Schemas
 description: Review the survey collection component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

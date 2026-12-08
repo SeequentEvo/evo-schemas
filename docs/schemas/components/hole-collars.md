@@ -1,5 +1,5 @@
 ---
-seoTitle: hole-collars Component for Evo Schemas | Seequent Developer Portal
+seoTitle: hole-collars Component for Evo Schemas
 description: Review the hole collars component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

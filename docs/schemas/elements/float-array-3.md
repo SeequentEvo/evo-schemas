@@ -1,5 +1,5 @@
 ---
-seoTitle: float-array-3 Element for Evo Schemas | Seequent Developer Portal
+seoTitle: float-array-3 Element for Evo Schemas
 description: Review the float array 3 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

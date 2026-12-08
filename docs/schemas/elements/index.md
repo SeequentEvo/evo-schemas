@@ -1,5 +1,5 @@
 ---
-seoTitle: Element Evo Schemas for Geoscience Objects | Seequent Developer Portal
+seoTitle: Element Evo Schemas for Geoscience Objects
 description: Explore Geoscience Objects elements schemas for Seequent Evo, supporting consistent data structures and reliable workflows.
 ---
 

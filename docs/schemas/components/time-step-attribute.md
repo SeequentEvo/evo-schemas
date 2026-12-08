@@ -1,5 +1,5 @@
 ---
-seoTitle: time-step-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: time-step-attribute Component for Evo Schemas
 description: Review the time step attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: embedded-line-geometry Component for Evo Schemas | Seequent Developer Portal
+seoTitle: embedded-line-geometry Component for Evo Schemas
 description: Review the embedded line geometry component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

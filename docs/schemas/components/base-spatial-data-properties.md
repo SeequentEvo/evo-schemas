@@ -1,5 +1,5 @@
 ---
-seoTitle: base-spatial-data-properties Component for Evo Schemas | Seequent Developer Portal
+seoTitle: base-spatial-data-properties Component for Evo Schemas
 description: Review the base spatial data properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

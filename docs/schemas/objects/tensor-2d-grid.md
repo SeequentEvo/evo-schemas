@@ -1,5 +1,5 @@
 ---
-seoTitle: tensor-2d-grid Object for Evo Schemas | Seequent Developer Portal
+seoTitle: tensor-2d-grid Object for Evo Schemas
 description: Review the tensor 2d grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: lineage Component for Evo Schemas | Seequent Developer Portal
+seoTitle: lineage Component for Evo Schemas
 description: Review the lineage component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

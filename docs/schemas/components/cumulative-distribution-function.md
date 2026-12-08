@@ -1,5 +1,5 @@
 ---
-seoTitle: cumulative-distribution-function Component for Evo Schemas | Seequent Developer Portal
+seoTitle: cumulative-distribution-function Component for Evo Schemas
 description: Review the cumulative distribution function component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

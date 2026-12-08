@@ -1,5 +1,5 @@
 ---
-seoTitle: channel-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: channel-attribute Component for Evo Schemas
 description: Review the channel attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

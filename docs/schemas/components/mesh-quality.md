@@ -1,5 +1,5 @@
 ---
-seoTitle: mesh-quality Component for Evo Schemas | Seequent Developer Portal
+seoTitle: mesh-quality Component for Evo Schemas
 description: Review the mesh quality component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

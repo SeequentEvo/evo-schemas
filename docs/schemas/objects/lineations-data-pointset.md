@@ -1,5 +1,5 @@
 ---
-seoTitle: lineations-data-pointset Object for Evo Schemas | Seequent Developer Portal
+seoTitle: lineations-data-pointset Object for Evo Schemas
 description: Review the lineations data pointset object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

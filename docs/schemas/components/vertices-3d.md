@@ -1,5 +1,5 @@
 ---
-seoTitle: vertices-3d Component for Evo Schemas | Seequent Developer Portal
+seoTitle: vertices-3d Component for Evo Schemas
 description: Review the vertices 3d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

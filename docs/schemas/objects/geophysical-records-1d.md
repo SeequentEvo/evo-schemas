@@ -1,5 +1,5 @@
 ---
-seoTitle: geophysical-records-1d Object for Evo Schemas | Seequent Developer Portal
+seoTitle: geophysical-records-1d Object for Evo Schemas
 description: Review the geophysical records 1d object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

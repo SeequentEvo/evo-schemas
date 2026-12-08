@@ -1,5 +1,5 @@
 ---
-seoTitle: attribute-list-property Component for Evo Schemas | Seequent Developer Portal
+seoTitle: attribute-list-property Component for Evo Schemas
 description: Review the attribute list property component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

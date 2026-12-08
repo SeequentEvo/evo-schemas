@@ -1,5 +1,5 @@
 ---
-seoTitle: hole-chunks Component for Evo Schemas | Seequent Developer Portal
+seoTitle: hole-chunks Component for Evo Schemas
 description: Review the hole chunks component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

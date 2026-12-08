@@ -1,5 +1,5 @@
 ---
-seoTitle: Geoscience Objects Data Structures | Seequent Developer Portal
+seoTitle: Geoscience Objects Data Structures
 description: Explore Geoscience Objects data structures for Seequent Evo, supporting trustworthy data, integrations, and custom workflows.
 ---
 

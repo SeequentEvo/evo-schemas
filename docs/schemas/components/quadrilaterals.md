@@ -1,5 +1,5 @@
 ---
-seoTitle: quadrilaterals Component for Evo Schemas | Seequent Developer Portal
+seoTitle: quadrilaterals Component for Evo Schemas
 description: Review the quadrilaterals component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

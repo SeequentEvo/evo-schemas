@@ -1,5 +1,5 @@
 ---
-seoTitle: drilling-campaign Object for Evo Schemas | Seequent Developer Portal
+seoTitle: drilling-campaign Object for Evo Schemas
 description: Review the drilling campaign object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

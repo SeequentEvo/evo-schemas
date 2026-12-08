@@ -1,5 +1,5 @@
 ---
-seoTitle: embedded-polyline-object Component for Evo Schemas | Seequent Developer Portal
+seoTitle: embedded-polyline-object Component for Evo Schemas
 description: Review the embedded polyline object component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

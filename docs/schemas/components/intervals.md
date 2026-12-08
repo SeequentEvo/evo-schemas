@@ -1,5 +1,5 @@
 ---
-seoTitle: intervals Component for Evo Schemas | Seequent Developer Portal
+seoTitle: intervals Component for Evo Schemas
 description: Review the intervals component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: color-array Element for Evo Schemas | Seequent Developer Portal
+seoTitle: color-array Element for Evo Schemas
 description: Review the color array element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

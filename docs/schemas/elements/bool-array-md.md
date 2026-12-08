@@ -1,5 +1,5 @@
 ---
-seoTitle: bool-array-md Element for Evo Schemas | Seequent Developer Portal
+seoTitle: bool-array-md Element for Evo Schemas
 description: Review the bool array md element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

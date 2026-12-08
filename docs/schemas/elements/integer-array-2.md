@@ -1,5 +1,5 @@
 ---
-seoTitle: integer-array-2 Element for Evo Schemas | Seequent Developer Portal
+seoTitle: integer-array-2 Element for Evo Schemas
 description: Review the integer array 2 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

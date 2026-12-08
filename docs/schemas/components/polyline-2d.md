@@ -1,5 +1,5 @@
 ---
-seoTitle: polyline-2d Component for Evo Schemas | Seequent Developer Portal
+seoTitle: polyline-2d Component for Evo Schemas
 description: Review the polyline 2d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

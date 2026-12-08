@@ -1,5 +1,5 @@
 ---
-seoTitle: block-model-category-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: block-model-category-attribute Component for Evo Schemas
 description: Review the block model category attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

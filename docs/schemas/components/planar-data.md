@@ -1,5 +1,5 @@
 ---
-seoTitle: planar-data Component for Evo Schemas | Seequent Developer Portal
+seoTitle: planar-data Component for Evo Schemas
 description: Review the planar data component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: one-of-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: one-of-attribute Component for Evo Schemas
 description: Review the one of attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

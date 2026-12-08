@@ -1,5 +1,5 @@
 ---
-seoTitle: bool-time-series Component for Evo Schemas | Seequent Developer Portal
+seoTitle: bool-time-series Component for Evo Schemas
 description: Review the bool time series component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: lines-2d-indices Component for Evo Schemas | Seequent Developer Portal
+seoTitle: lines-2d-indices Component for Evo Schemas
 description: Review the lines 2d indices component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: rotation Component for Evo Schemas | Seequent Developer Portal
+seoTitle: rotation Component for Evo Schemas
 description: Review the rotation component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

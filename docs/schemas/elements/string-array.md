@@ -1,5 +1,5 @@
 ---
-seoTitle: string-array Element for Evo Schemas | Seequent Developer Portal
+seoTitle: string-array Element for Evo Schemas
 description: Review the string array element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

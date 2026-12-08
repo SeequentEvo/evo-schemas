@@ -1,5 +1,5 @@
 ---
-seoTitle: base-object-properties Component for Evo Schemas | Seequent Developer Portal
+seoTitle: base-object-properties Component for Evo Schemas
 description: Review the base object properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

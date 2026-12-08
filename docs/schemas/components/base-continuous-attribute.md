@@ -1,5 +1,5 @@
 ---
-seoTitle: base-continuous-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: base-continuous-attribute Component for Evo Schemas
 description: Review the base continuous attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

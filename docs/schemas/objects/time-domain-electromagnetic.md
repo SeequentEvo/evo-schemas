@@ -1,5 +1,5 @@
 ---
-seoTitle: time-domain-electromagnetic Object for Evo Schemas | Seequent Developer Portal
+seoTitle: time-domain-electromagnetic Object for Evo Schemas
 description: Review the time domain electromagnetic object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

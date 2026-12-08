@@ -1,5 +1,5 @@
 ---
-seoTitle: time-domain-electromagnetic-channel Component for Evo Schemas | Seequent Developer Portal
+seoTitle: time-domain-electromagnetic-channel Component for Evo Schemas
 description: Review the time domain electromagnetic channel component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

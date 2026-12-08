@@ -1,5 +1,5 @@
 ---
-seoTitle: base-category-attribute Component for Evo Schemas | Seequent Developer Portal
+seoTitle: base-category-attribute Component for Evo Schemas
 description: Review the base category attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

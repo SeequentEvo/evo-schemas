@@ -1,5 +1,5 @@
 ---
-seoTitle: desurvey-method Component for Evo Schemas | Seequent Developer Portal
+seoTitle: desurvey-method Component for Evo Schemas
 description: Review the desurvey method component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

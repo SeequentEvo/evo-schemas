@@ -1,5 +1,5 @@
 ---
-seoTitle: brep-container Component for Evo Schemas | Seequent Developer Portal
+seoTitle: brep-container Component for Evo Schemas
 description: Review the brep container component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 

@@ -1,5 +1,5 @@
 ---
-seoTitle: geological-sections Object for Evo Schemas | Seequent Developer Portal
+seoTitle: geological-sections Object for Evo Schemas
 description: Review the geological sections object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
 ---
 
