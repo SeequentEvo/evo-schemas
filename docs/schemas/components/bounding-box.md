@@ -1,3 +1,8 @@
+---
+seoTitle: bounding-box Component for Evo Schemas
+description: Review the bounding box component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/bounding-box-1.0.1.md';
 

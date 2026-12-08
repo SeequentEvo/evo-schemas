@@ -1,3 +1,8 @@
+---
+seoTitle: Documentation Conventions Versioning And Release Process for Geoscience Objects
+description: Review documentation conventions for Geoscience Objects, including schema governance practices that support reliable Seequent Evo data workflows.
+---
+
 import Alert from '@mui/material/Alert';
 
 # Documentation Conventions
