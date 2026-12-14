@@ -1,6 +1,6 @@
 ---
 seoTitle: Understanding Attributes Understanding Schemas for Geoscience Objects
-description: Learn how attributes works in Geoscience Objects schemas, with guidance for trusted Seequent Evo data workflows.
+description: Learn how attributes work in Geoscience Objects schemas, with guidance for trusted Seequent Evo data workflows.
 ---
 
 # Understanding attributes
