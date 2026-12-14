@@ -1,0 +1,52 @@
+name: "Dependabot Triage"
+
+# Opens a fix PR for open Dependabot alerts in each uv lockfile EVEN WHEN the fix is
+# not compatible (CI then fails visibly), and maintains ONE issue listing open alerts and
+# stale or failing PRs. It never merges or approves anything.
+# See docs/dependency-management.md.
+
+on:
+  schedule:
+    - cron: '0 20 * * 0' # Monday morning NZ time
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run uv and print the report to the job summary without pushing, opening PRs or touching issues"
+        type: boolean
+        default: false
+
+# Writes use the GitHub App token below (so PR checks run); the default token only checks out.
+permissions:
+  contents: read
+
+concurrency:
+  group: dependabot-triage
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    name: Fix and triage Dependabot alerts
+    runs-on: ubuntu-latest
+    if: github.repository == 'SeequentEvo/evo-schemas'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.DEPENDABOT_TRIAGE_APP_ID }}
+          private-key: ${{ secrets.DEPENDABOT_TRIAGE_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+
+      - name: Fix alerts and triage
+        uses: actions/github-script@v9
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        with:
+          github-token: ${{ steps.app-token.outputs.token }}
+          script: |
+            const script = require('${{ github.workspace }}/.github/scripts/dependabot-triage.js');
+            await script({ github, context, core, exec });
