@@ -1,6 +1,6 @@
 ---
 seoTitle: Geoscience Object Schemas, Evo Data Structures
-description: Explore Geoscience Objects objects schemas for Seequent Evo, supporting consistent data structures and reliable workflows.
+description: Explore Geoscience Object schemas for Seequent Evo, supporting consistent data structures and reliable workflows.
 ---
 
 # Geoscience object schemas
