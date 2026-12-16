@@ -1,6 +1,6 @@
 ---
 seoTitle: index-array-8 Element for Evo Schemas
-description: Review the index array 8 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of index octuplets (width = 8).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

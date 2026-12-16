@@ -1,6 +1,6 @@
 ---
 seoTitle: segments Component for Evo Schemas
-description: Review the segments component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The segments component defines a set of line segments by pairs of vertex indices.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

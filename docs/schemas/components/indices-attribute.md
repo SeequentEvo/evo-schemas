@@ -1,6 +1,6 @@
 ---
 seoTitle: indices-attribute Component for Evo Schemas
-description: Review the indices attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: An indices attribute stores index references to elements of a related object.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

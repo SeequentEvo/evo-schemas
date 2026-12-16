@@ -1,6 +1,6 @@
 ---
 seoTitle: Schema Versioning Policy Versioning And Release Process for Geoscience Objects
-description: Review schema versioning policy for Geoscience Objects, including versioning practices that support reliable Seequent Evo data workflows.
+description: Geoscience Data Objects in Evo are how we represent core geoscientific concepts in digital form.
 ---
 
 import Alert from '@mui/material/Alert';

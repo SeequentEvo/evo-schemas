@@ -1,6 +1,6 @@
 ---
 seoTitle: triangle-mesh Object for Evo Schemas
-description: Review the triangle mesh object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A discretization of a 3D domain into triangles.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

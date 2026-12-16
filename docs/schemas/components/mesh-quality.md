@@ -1,6 +1,6 @@
 ---
 seoTitle: mesh-quality Component for Evo Schemas
-description: Review the mesh quality component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A set of quality guarantees associated with a mesh.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

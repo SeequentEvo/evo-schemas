@@ -1,6 +1,6 @@
 ---
 seoTitle: intervals Component for Evo Schemas
-description: Review the intervals component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The intervals component defines a set of ranges between pairs of numbers, typically representing depth or distance intervals along a drillhole or survey line.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

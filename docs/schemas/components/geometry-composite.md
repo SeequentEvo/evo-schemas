@@ -1,6 +1,6 @@
 ---
 seoTitle: geometry-composite Component for Evo Schemas
-description: Review the geometry composite component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The geometry-composite component groups multiple geometry types into a single composite.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

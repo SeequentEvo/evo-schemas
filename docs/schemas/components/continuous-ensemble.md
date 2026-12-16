@@ -1,6 +1,6 @@
 ---
 seoTitle: continuous-ensemble Component for Evo Schemas
-description: Review the continuous ensemble component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The continuous-ensemble component stores an ensemble of continuous-valued realisations.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: embedded-polyline-object Component for Evo Schemas
-description: Review the embedded polyline object component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The embedded-polyline-object component represents a named polyline/polygon object that references parts within an embedded-line-geometry.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

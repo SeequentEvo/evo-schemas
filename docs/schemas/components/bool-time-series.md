@@ -1,6 +1,6 @@
 ---
 seoTitle: bool-time-series Component for Evo Schemas
-description: Review the bool time series component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A boolean time-series attribute stores boolean values that vary over time.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

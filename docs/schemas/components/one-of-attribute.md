@@ -1,6 +1,6 @@
 ---
 seoTitle: one-of-attribute Component for Evo Schemas
-description: Review the one of attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The one-of-attribute component is a discriminated union defining the set of attribute types that can be used within an attribute list.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

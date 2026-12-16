@@ -1,6 +1,6 @@
 ---
 seoTitle: brep-container Component for Evo Schemas
-description: Review the brep container component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The brep-container component stores a Boundary Representation (BRep) model along with its discretised form.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

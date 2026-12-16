@@ -1,6 +1,6 @@
 ---
 seoTitle: bool-array-md Element for Evo Schemas
-description: Review the bool array md element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Multi-dimensional array of boolean values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

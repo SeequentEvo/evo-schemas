@@ -1,6 +1,6 @@
 ---
 seoTitle: ellipsoids Component for Evo Schemas
-description: Review the ellipsoids component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The ellipsoids component stores a collection of ellipsoid definitions, typically one per spatial location or cell, used to describe spatially varying anisotropy.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

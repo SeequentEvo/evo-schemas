@@ -1,6 +1,6 @@
 ---
 seoTitle: embedded-mesh-object Component for Evo Schemas
-description: Review the embedded mesh object component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The embedded-mesh-object component represents a named mesh object that references parts within an embedded-triangulated-mesh.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

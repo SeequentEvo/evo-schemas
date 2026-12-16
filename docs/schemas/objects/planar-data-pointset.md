@@ -1,6 +1,6 @@
 ---
 seoTitle: planar-data-pointset Object for Evo Schemas
-description: Review the planar data pointset object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The planar-data-pointset schema is a variant of the generic pointset schema.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

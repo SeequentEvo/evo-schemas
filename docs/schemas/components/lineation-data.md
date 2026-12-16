@@ -1,6 +1,6 @@
 ---
 seoTitle: lineation-data Component for Evo Schemas
-description: Review the lineation data component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The lineation-data component associates lineation orientation measurements with spatial locations.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

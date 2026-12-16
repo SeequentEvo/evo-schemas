@@ -1,6 +1,6 @@
 ---
 seoTitle: regular-masked-3d-grid Object for Evo Schemas
-description: Review the regular masked 3d grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The regular-masked-3d-grid object captures the geometry and attributes of a regular grid with inactive cells.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

@@ -1,6 +1,6 @@
 ---
 seoTitle: resistivity-ip-phaseip-survey-properties Component for Evo Schemas
-description: Review the resistivity IP phaseip survey properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Survey properties specific to Phase Induced Polarization (PHASEIP) resistivity-IP surveys.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

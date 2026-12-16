@@ -1,6 +1,6 @@
 ---
 seoTitle: base-spatial-data-properties Component for Evo Schemas
-description: Review the base spatial data properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The base-spatial-data-properties component extends base-object-properties with fields required by all spatial data objects.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

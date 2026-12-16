@@ -1,6 +1,6 @@
 ---
 seoTitle: survey-line Component for Evo Schemas
-description: Review the survey line component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The survey-line component defines a survey line — a spatial path along which geophysical measurements were collected.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

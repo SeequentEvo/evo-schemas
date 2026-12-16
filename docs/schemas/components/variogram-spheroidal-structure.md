@@ -1,6 +1,6 @@
 ---
 seoTitle: variogram-spheroidal-structure Component for Evo Schemas
-description: Review the variogram spheroidal structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A spheroidal variogram model structure, used as a component of the variogram object.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

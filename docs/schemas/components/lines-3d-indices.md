@@ -1,6 +1,6 @@
 ---
 seoTitle: lines-3d-indices Component for Evo Schemas
-description: Review the lines 3d indices component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The lines-3d-indices component describes endpoints for 3D line segments.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

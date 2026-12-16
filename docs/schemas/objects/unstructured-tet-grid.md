@@ -1,6 +1,6 @@
 ---
 seoTitle: unstructured-tet-grid Object for Evo Schemas
-description: Review the unstructured tet grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Represents an unstructured tetrahedral grid where cells are tetrahedrons.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

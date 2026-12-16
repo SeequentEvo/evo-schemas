@@ -1,6 +1,6 @@
 ---
 seoTitle: bounding-box Component for Evo Schemas
-description: Review the bounding box component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The bounding-box component defines the geographic extents of a spatial dataset as an axis-aligned box.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

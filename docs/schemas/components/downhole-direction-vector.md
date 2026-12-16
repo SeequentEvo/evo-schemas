@@ -1,6 +1,6 @@
 ---
 seoTitle: downhole-direction-vector Component for Evo Schemas
-description: Review the downhole direction vector component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The downhole-direction-vector component represents the direction and length of a downhole segment.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

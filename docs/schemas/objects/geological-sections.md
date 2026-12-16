@@ -1,6 +1,6 @@
 ---
 seoTitle: geological-sections Object for Evo Schemas
-description: Review the geological sections object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The geological-sections schema is used to store geology as a set of planar cross sections.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

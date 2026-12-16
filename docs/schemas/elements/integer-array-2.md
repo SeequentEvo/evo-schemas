@@ -1,6 +1,6 @@
 ---
 seoTitle: integer-array-2 Element for Evo Schemas
-description: Review the integer array 2 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of integer values with two values per row (N×2).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

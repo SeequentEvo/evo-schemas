@@ -1,6 +1,6 @@
 ---
 seoTitle: unstructured-hex-grid Object for Evo Schemas
-description: Review the unstructured hex grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Represents an unstructured hexahedral grid where cells are hexahedrons.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

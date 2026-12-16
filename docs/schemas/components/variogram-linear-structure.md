@@ -1,6 +1,6 @@
 ---
 seoTitle: variogram-linear-structure Component for Evo Schemas
-description: Review the variogram linear structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A linear variogram model structure, used as a component of the variogram object.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

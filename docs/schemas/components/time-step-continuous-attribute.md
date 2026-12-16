@@ -1,6 +1,6 @@
 ---
 seoTitle: time-step-continuous-attribute Component for Evo Schemas
-description: Review the time step continuous attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The time-step-continuous-attribute component represents a time step defined as elapsed time since a start time, with associated continuous (floating-point) values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

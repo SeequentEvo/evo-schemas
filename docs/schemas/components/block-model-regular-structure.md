@@ -1,6 +1,6 @@
 ---
 seoTitle: block-model-regular-structure Component for Evo Schemas
-description: Review the block model regular structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The block-model-regular-structure component defines the structure of a regular (non-subblocked) block model.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

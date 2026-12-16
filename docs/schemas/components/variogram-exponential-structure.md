@@ -1,6 +1,6 @@
 ---
 seoTitle: variogram-exponential-structure Component for Evo Schemas
-description: Review the variogram exponential structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: An exponential variogram model structure, used as a component of the variogram object.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

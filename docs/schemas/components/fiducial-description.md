@@ -1,6 +1,6 @@
 ---
 seoTitle: fiducial-description Component for Evo Schemas
-description: Review the fiducial description component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The fiducial-description component defines a fiducial — a value that uniquely describes data acquired at a specific instance along a survey line.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

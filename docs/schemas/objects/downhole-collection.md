@@ -1,6 +1,6 @@
 ---
 seoTitle: downhole-collection Object for Evo Schemas
-description: Review the downhole collection object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: This documentation provides a comprehensive guide to the JSON schema for downhole collection geoscience objects.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

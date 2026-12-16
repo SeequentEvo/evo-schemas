@@ -1,6 +1,6 @@
 ---
 seoTitle: base-object-properties Component for Evo Schemas
-description: Review the base object properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The base-object-properties component defines properties common to all Geoscience Objects.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

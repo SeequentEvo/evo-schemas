@@ -1,6 +1,6 @@
 ---
 seoTitle: line-segments Object for Evo Schemas
-description: Review the line segments object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A collection of lines composed of straight segments.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

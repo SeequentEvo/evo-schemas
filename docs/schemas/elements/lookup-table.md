@@ -1,6 +1,6 @@
 ---
 seoTitle: lookup-table Element for Evo Schemas
-description: Review the lookup table element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A key-value mapping from integer keys to string values, stored as binary data.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

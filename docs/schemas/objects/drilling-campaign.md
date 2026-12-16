@@ -1,6 +1,6 @@
 ---
 seoTitle: drilling-campaign Object for Evo Schemas
-description: Review the drilling campaign object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: This documentation provides a comprehensive guide to the JSON schema for drilling campaign geoscience objects.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

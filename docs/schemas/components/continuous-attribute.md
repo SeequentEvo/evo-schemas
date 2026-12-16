@@ -1,6 +1,6 @@
 ---
 seoTitle: continuous-attribute Component for Evo Schemas
-description: Review the continuous attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A continuous attribute stores a range of floating-point values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

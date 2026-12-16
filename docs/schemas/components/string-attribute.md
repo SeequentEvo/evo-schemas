@@ -1,6 +1,6 @@
 ---
 seoTitle: string-attribute Component for Evo Schemas
-description: Review the string attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A string attribute stores a list of string values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

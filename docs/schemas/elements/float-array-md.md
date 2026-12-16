@@ -1,6 +1,6 @@
 ---
 seoTitle: float-array-md Element for Evo Schemas
-description: Review the float array md element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Multi-dimensional array of 64-bit floating-point values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

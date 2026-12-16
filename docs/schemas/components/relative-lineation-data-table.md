@@ -1,6 +1,6 @@
 ---
 seoTitle: relative-lineation-data-table Component for Evo Schemas
-description: Review the relative lineation data table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The relative-lineation-data-table component stores lineation measurement data relative to a drillhole, combining depth intervals with lineation orientations.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

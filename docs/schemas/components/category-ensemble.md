@@ -1,6 +1,6 @@
 ---
 seoTitle: category-ensemble Component for Evo Schemas
-description: Review the category ensemble component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The category-ensemble component stores an ensemble of categorical realisations.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

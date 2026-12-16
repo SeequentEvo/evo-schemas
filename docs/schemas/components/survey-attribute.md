@@ -1,6 +1,6 @@
 ---
 seoTitle: survey-attribute Component for Evo Schemas
-description: Review the survey attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A survey attribute stores a list of values corresponding to survey data points.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

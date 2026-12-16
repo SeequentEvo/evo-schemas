@@ -1,6 +1,6 @@
 ---
 seoTitle: date-time-array Element for Evo Schemas
-description: Review the date time array element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of date-time values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

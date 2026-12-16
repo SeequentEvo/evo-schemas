@@ -1,6 +1,6 @@
 ---
 seoTitle: variogram Object for Evo Schemas
-description: Review the variogram object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The variogram object captures the parameters of variogram models as used in geostatistical analysis and modelling.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

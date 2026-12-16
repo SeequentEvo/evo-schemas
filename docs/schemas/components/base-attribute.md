@@ -1,6 +1,6 @@
 ---
 seoTitle: base-attribute Component for Evo Schemas
-description: Review the base attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The base-attribute component defines the three properties common to all attribute types.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

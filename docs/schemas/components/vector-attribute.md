@@ -1,6 +1,6 @@
 ---
 seoTitle: vector-attribute Component for Evo Schemas
-description: Review the vector attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A vector attribute stores N-dimensional vectors.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

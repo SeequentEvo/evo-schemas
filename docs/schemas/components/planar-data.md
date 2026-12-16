@@ -1,6 +1,6 @@
 ---
 seoTitle: planar-data Component for Evo Schemas
-description: Review the planar data component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The planar-data component associates planar orientation measurements (strike, dip) with spatial locations.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

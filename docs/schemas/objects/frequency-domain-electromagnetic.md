@@ -1,6 +1,6 @@
 ---
 seoTitle: frequency-domain-electromagnetic Object for Evo Schemas
-description: Review the frequency domain electromagnetic object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The frequency-domain-electromagnetic object captures the properties and measurements related to frequency domain electromagnetic surveys.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

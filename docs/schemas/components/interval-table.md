@@ -1,6 +1,6 @@
 ---
 seoTitle: interval-table Component for Evo Schemas
-description: Review the interval table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The interval-table component represents a table of interval data, combining from-to ranges with associated attributes.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: global-ellipsoid Object for Evo Schemas
-description: Review the global ellipsoid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The global-ellipsoid object captures the parameters of an ellipsoid.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

@@ -1,6 +1,6 @@
 ---
 seoTitle: time-step-attribute Component for Evo Schemas
-description: Review the time step attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The time-step-attribute component defines a time step that can be represented either by a date-time value or as elapsed time (seconds, minutes, hours, months, etc.) since a start time.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

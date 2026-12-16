@@ -1,6 +1,6 @@
 ---
 seoTitle: reversible-index Element for Evo Schemas
-description: Review the reversible index element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: An index reference to a geometry part with an optional reversal flag.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

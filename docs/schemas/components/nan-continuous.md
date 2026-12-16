@@ -1,6 +1,6 @@
 ---
 seoTitle: nan-continuous Component for Evo Schemas
-description: Review the nan continuous component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The nan-continuous component defines values used to designate not-a-number (NaN) for floating-point data.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

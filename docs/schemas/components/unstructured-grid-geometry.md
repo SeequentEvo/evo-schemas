@@ -1,6 +1,6 @@
 ---
 seoTitle: unstructured-grid-geometry Component for Evo Schemas
-description: Review the unstructured grid geometry component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The unstructured-grid-geometry component describes the geometry of an unstructured grid, composed of vertices, cell definitions, and connectivity indices.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

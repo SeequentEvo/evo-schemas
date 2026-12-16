@@ -1,6 +1,6 @@
 ---
 seoTitle: integer-array-md Element for Evo Schemas
-description: Review the integer array md element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Multi-dimensional array of integer values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

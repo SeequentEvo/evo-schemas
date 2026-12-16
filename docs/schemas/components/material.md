@@ -1,6 +1,6 @@
 ---
 seoTitle: material Component for Evo Schemas
-description: Review the material component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Material associated with volumes or surfaces.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: binary-blob Element for Evo Schemas
-description: Review the binary blob element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Reference to binary data storage.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

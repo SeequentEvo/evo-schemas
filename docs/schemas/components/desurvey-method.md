@@ -1,6 +1,6 @@
 ---
 seoTitle: desurvey-method Component for Evo Schemas
-description: Review the desurvey method component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The desurvey-method component specifies the algorithm used to calculate 3D drillhole paths from survey measurements (azimuth and dip readings at measured depths).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

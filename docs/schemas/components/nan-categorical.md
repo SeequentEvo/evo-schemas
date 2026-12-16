@@ -1,6 +1,6 @@
 ---
 seoTitle: nan-categorical Component for Evo Schemas
-description: Review the nan categorical component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The nan-categorical component defines values used to designate not-a-number (NaN) for integral data.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

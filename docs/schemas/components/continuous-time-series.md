@@ -1,6 +1,6 @@
 ---
 seoTitle: continuous-time-series Component for Evo Schemas
-description: Review the continuous time series component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A continuous time-series attribute stores floating-point values that vary over time.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

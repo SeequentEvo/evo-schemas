@@ -1,6 +1,6 @@
 ---
 seoTitle: base-category-attribute Component for Evo Schemas
-description: Review the base category attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The base-category-attribute component extends base-attribute with an optional attribute_description property (via category-attribute-description) that provides metadata such as discipline and type.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

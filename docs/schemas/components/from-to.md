@@ -1,6 +1,6 @@
 ---
 seoTitle: from-to Component for Evo Schemas
-description: Review the from to component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The from-to component describes a from-to depth range, commonly used in drillhole data to define intervals along a hole trace.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

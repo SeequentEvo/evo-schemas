@@ -1,6 +1,6 @@
 ---
 seoTitle: non-parametric-continuous-cumulative-distribution Object for Evo Schemas
-description: Review the non parametric continuous cumulative distribution object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The non-parametric-continuous-cumulative-distribution object captures the statistical cumulative distribution function (CDF) of a property.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

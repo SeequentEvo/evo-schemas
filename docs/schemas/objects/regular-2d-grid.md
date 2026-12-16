@@ -1,6 +1,6 @@
 ---
 seoTitle: regular-2d-grid Object for Evo Schemas
-description: Review the regular 2d grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Represents a regularly-sampled two-dimensional grid (i.e., image) and data attached to the cells and vertices.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

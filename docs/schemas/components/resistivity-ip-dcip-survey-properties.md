@@ -1,6 +1,6 @@
 ---
 seoTitle: resistivity-ip-dcip-survey-properties Component for Evo Schemas
-description: Review the resistivity IP DCIP survey properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Survey properties specific to Direct Current Induced Polarization (DCIP) resistivity-IP surveys.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

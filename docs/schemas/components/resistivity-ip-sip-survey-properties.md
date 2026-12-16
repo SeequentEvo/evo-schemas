@@ -1,6 +1,6 @@
 ---
 seoTitle: resistivity-ip-sip-survey-properties Component for Evo Schemas
-description: Review the resistivity IP SIP survey properties component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Survey properties specific to Spectral Induced Polarization (SIP) resistivity-IP surveys.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

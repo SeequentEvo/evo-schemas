@@ -1,6 +1,6 @@
 ---
 seoTitle: pointset Object for Evo Schemas
-description: Review the pointset object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The pointset object captures a set of points in space and their associated attributes.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

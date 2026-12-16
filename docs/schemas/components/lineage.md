@@ -1,6 +1,6 @@
 ---
 seoTitle: lineage Component for Evo Schemas
-description: Review the lineage component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The lineage component records provenance information for a Geoscience Object, describing how the object was created and what data sources contributed to it.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

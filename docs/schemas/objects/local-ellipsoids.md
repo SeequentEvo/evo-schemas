@@ -1,6 +1,6 @@
 ---
 seoTitle: local-ellipsoids Object for Evo Schemas
-description: Review the local ellipsoids object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The local-ellipsoids object captures a set of spatially located ellipsoids.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

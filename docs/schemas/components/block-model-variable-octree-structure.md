@@ -1,6 +1,6 @@
 ---
 seoTitle: block-model-variable-octree-structure Component for Evo Schemas
-description: Review the block model variable octree structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The block-model-variable-octree-structure component defines the structure of a variable-octree subblocked model.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: design-geometry Object for Evo Schemas
-description: Review the design geometry object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A design geometry describes either a 2D planar or 3D geometry suitable for use in a numerical model.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

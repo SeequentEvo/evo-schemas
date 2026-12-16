@@ -1,6 +1,6 @@
 ---
 seoTitle: integer-attribute Component for Evo Schemas
-description: Review the integer attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: An integer attribute stores a range of integer values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

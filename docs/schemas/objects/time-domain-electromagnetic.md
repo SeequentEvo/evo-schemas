@@ -1,6 +1,6 @@
 ---
 seoTitle: time-domain-electromagnetic Object for Evo Schemas
-description: Review the time domain electromagnetic object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A time-domain electromagnetic (TDEM) object represents geolocated, time-stamped TDEM survey data.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

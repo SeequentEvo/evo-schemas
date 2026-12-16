@@ -1,6 +1,6 @@
 ---
 seoTitle: frequency-domain-electromagnetic-channel Component for Evo Schemas
-description: Review the frequency domain electromagnetic channel component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The frequency-domain-electromagnetic-channel component defines a single frequency channel in a frequency-domain electromagnetic (FDEM) survey, including the operating frequency and associated measurement parameters.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

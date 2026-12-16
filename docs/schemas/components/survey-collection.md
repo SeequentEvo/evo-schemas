@@ -1,6 +1,6 @@
 ---
 seoTitle: survey-collection Component for Evo Schemas
-description: Review the survey collection component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The survey-collection component groups survey data into a collection with a collection number, type, identifier, and associated survey attributes.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

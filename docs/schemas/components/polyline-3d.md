@@ -1,6 +1,6 @@
 ---
 seoTitle: polyline-3d Component for Evo Schemas
-description: Review the polyline 3d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The polyline-3d component describes a 3D polyline, defined as a contiguous sequence of vertices.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

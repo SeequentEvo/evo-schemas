@@ -1,6 +1,6 @@
 ---
 seoTitle: downhole-attributes Component for Evo Schemas
-description: Review the downhole attributes component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The downhole-attributes component represents attributes associated with downhole locations, including the indices, counts, and offsets into locations and attribute tables.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

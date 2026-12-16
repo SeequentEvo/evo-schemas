@@ -1,6 +1,6 @@
 ---
 seoTitle: resistivity-ip Object for Evo Schemas
-description: Review the resistivity IP object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A resistivity-IP object represents geolocated, time-stamped resistivity and induced polarization (IP) survey data.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

@@ -1,6 +1,6 @@
 ---
 seoTitle: lengths Component for Evo Schemas
-description: Review the lengths component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The lengths component stores an array of scalar length values representing layer thicknesses.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

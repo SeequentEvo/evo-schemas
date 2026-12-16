@@ -1,6 +1,6 @@
 ---
 seoTitle: surface-mesh Component for Evo Schemas
-description: Review the surface mesh component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The surface-mesh component describes a triangulated surface mesh.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: cumulative-distribution-function Component for Evo Schemas
-description: Review the cumulative distribution function component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The cumulative-distribution-function component represents a non-parametric cumulative distribution function (CDF).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

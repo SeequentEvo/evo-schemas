@@ -1,6 +1,6 @@
 ---
 seoTitle: relative-planar-data-table Component for Evo Schemas
-description: Review the relative planar data table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The relative-planar-data-table component stores planar orientation measurement data relative to a drillhole, combining depth intervals with planar orientations (dip/dip-azimuth).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: distance-table Component for Evo Schemas
-description: Review the distance table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The distance-table component represents a table of distance-based data, associating measured distances with attribute values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

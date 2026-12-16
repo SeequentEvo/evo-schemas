@@ -1,6 +1,6 @@
 ---
 seoTitle: category-time-series Component for Evo Schemas
-description: Review the category time series component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A category time-series attribute stores categorical values that vary over time.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

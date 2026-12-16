@@ -1,6 +1,6 @@
 ---
 seoTitle: experimental-variogram Object for Evo Schemas
-description: Review the experimental variogram object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The experimental-variogram object is used to capture spatial variability of univariate data across an area of interest.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

@@ -1,6 +1,6 @@
 ---
 seoTitle: color Element for Evo Schemas
-description: Review the color element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A single 32-bit colour value stored as an unsigned integer.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

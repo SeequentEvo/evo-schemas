@@ -1,6 +1,6 @@
 ---
 seoTitle: rotation Component for Evo Schemas
-description: Review the rotation component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Rotation in 3D space described by 3 in-plane rotations, all rotating clockwise about the Z, then X, and finally Z axes.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

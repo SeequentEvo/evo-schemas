@@ -1,6 +1,6 @@
 ---
 seoTitle: hole-collars Component for Evo Schemas
-description: Review the hole collars component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The hole-collars component represents the surface locations where drillholes begin.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

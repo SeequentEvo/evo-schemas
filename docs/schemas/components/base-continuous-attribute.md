@@ -1,6 +1,6 @@
 ---
 seoTitle: base-continuous-attribute Component for Evo Schemas
-description: Review the base continuous attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The base-continuous-attribute component extends base-attribute with an optional attribute_description property (via attribute-description) that provides metadata such as discipline, unit, and scale.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: geometry-part Component for Evo Schemas
-description: Review the geometry part component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The geometry-part component describes a named part within a composite geometry, associating a section of shared geometry with metadata.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

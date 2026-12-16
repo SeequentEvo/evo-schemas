@@ -1,6 +1,6 @@
 ---
 seoTitle: polyline-2d Component for Evo Schemas
-description: Review the polyline 2d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The polyline-2d component describes a 2D polyline, defined as a contiguous sequence of vertices.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

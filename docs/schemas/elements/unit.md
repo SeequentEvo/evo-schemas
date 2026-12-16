@@ -1,6 +1,6 @@
 ---
 seoTitle: unit Element for Evo Schemas
-description: Review the unit element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Defines physical measurement units as a string enum with 125+ supported unit categories, each corresponding to a physical dimension.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

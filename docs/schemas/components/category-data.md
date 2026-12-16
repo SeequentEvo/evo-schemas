@@ -1,6 +1,6 @@
 ---
 seoTitle: category-data Component for Evo Schemas
-description: Review the category data component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The category-data component defines the lookup-table structure used by category-attribute.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

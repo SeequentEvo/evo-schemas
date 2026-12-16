@@ -1,6 +1,6 @@
 ---
 seoTitle: embedded-line-geometry Component for Evo Schemas
-description: Review the embedded line geometry component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The embedded-line-geometry component represents a set of polylines composed of straight line segments.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

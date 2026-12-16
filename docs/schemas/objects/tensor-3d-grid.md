@@ -1,6 +1,6 @@
 ---
 seoTitle: tensor-3d-grid Object for Evo Schemas
-description: Review the tensor 3d grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Represents a three-dimensional tensor grid where cells may have different sizes.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

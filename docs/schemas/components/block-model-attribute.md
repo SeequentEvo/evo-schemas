@@ -1,6 +1,6 @@
 ---
 seoTitle: block-model-attribute Component for Evo Schemas
-description: Review the block model attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A block model attribute extends the standard attribute system for use with block model data.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

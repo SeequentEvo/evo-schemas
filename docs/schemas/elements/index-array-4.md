@@ -1,6 +1,6 @@
 ---
 seoTitle: index-array-4 Element for Evo Schemas
-description: Review the index array 4 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of index quadruplets (width = 4).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

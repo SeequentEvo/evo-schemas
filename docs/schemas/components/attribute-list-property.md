@@ -1,6 +1,6 @@
 ---
 seoTitle: attribute-list-property Component for Evo Schemas
-description: Review the attribute list property component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The attribute-list-property component wraps the one-of-attribute array into a named attributes property.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: date-time-attribute Component for Evo Schemas
-description: Review the date time attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A date-time attribute stores a range of timestamps.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

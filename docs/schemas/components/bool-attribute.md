@@ -1,6 +1,6 @@
 ---
 seoTitle: bool-attribute Component for Evo Schemas
-description: Review the bool attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A boolean attribute stores true/false values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

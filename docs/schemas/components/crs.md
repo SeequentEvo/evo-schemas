@@ -1,6 +1,6 @@
 ---
 seoTitle: crs Component for Evo Schemas
-description: Review the CRS component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: "The coordinate reference system (CRS) component specifies the spatial reference for an object's coordinate data."
 ---
 
 import SchemaUri from '@theme/SchemaUri';

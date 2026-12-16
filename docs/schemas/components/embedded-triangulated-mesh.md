@@ -1,6 +1,6 @@
 ---
 seoTitle: embedded-triangulated-mesh Component for Evo Schemas
-description: Review the embedded triangulated mesh component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The embedded-triangulated-mesh component represents a triangulated mesh that can be decomposed into parts.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

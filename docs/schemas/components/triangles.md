@@ -1,6 +1,6 @@
 ---
 seoTitle: triangles Component for Evo Schemas
-description: Review the triangles component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The triangles component defines a set of triangles by their vertices and connectivity.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

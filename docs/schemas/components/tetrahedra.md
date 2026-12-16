@@ -1,6 +1,6 @@
 ---
 seoTitle: tetrahedra Component for Evo Schemas
-description: Review the tetrahedra component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The tetrahedra component defines a set of tetrahedral cells by their vertices and connectivity.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

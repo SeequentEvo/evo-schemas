@@ -1,6 +1,6 @@
 ---
 seoTitle: block-model-flexible-structure Component for Evo Schemas
-description: Review the block model flexible structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The block-model-flexible-structure component defines the structure of a flexibly-subblocked block model.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

@@ -1,6 +1,6 @@
 ---
 seoTitle: index-array-2 Element for Evo Schemas
-description: Review the index array 2 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of index pairs (width = 2).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

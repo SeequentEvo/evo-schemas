@@ -1,6 +1,6 @@
 ---
 seoTitle: resistivity-ip-line Component for Evo Schemas
-description: Review the resistivity IP line component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The resistivity-ip-line component represents a single line of resistivity-IP survey data, including electrode positions, measurements, and associated attributes.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

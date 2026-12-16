@@ -1,6 +1,6 @@
 ---
 seoTitle: survey-attribute-definition Component for Evo Schemas
-description: Review the survey attribute definition component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The survey-attribute-definition component defines common properties for attributes in survey data, including the attribute name, spatial offset, and description.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

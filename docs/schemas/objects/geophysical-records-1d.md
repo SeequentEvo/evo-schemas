@@ -1,6 +1,6 @@
 ---
 seoTitle: geophysical-records-1d Object for Evo Schemas
-description: Review the geophysical records 1d object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The geophysical-records-1d object captures physical properties related to 1D geophysical records.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';

@@ -1,6 +1,6 @@
 ---
 seoTitle: vertices-3d Component for Evo Schemas
-description: Review the vertices 3d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The vertices-3d component stores a set of 3D vertex coordinates.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

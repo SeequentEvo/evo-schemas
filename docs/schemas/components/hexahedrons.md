@@ -1,6 +1,6 @@
 ---
 seoTitle: hexahedrons Component for Evo Schemas
-description: Review the hexahedrons component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The hexahedrons component defines a set of hexahedral (brick) cells by their vertices and connectivity.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

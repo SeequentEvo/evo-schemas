@@ -1,6 +1,6 @@
 ---
 seoTitle: string-array Element for Evo Schemas
-description: Review the string array element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of string values.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

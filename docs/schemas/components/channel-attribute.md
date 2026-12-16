@@ -1,6 +1,6 @@
 ---
 seoTitle: channel-attribute Component for Evo Schemas
-description: Review the channel attribute component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The channel-attribute component stores data for a single channel in a multi-channel geophysical survey.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

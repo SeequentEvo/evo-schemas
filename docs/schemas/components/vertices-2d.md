@@ -1,6 +1,6 @@
 ---
 seoTitle: vertices-2d Component for Evo Schemas
-description: Review the vertices 2d component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The vertices-2d component stores a set of 2D vertex coordinates.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

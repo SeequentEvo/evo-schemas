@@ -1,6 +1,6 @@
 ---
 seoTitle: data-table Component for Evo Schemas
-description: Review the data table component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The data-table component represents a named table of attribute data.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

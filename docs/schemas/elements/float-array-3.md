@@ -1,6 +1,6 @@
 ---
 seoTitle: float-array-3 Element for Evo Schemas
-description: Review the float array 3 element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Array of 64-bit floating-point values with three values per row (N×3).
 ---
 
 import SchemaUri from '@theme/SchemaUri';

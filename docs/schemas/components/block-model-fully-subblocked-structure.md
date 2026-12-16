@@ -1,6 +1,6 @@
 ---
 seoTitle: block-model-fully-subblocked-structure Component for Evo Schemas
-description: Review the block model fully subblocked structure component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The block-model-fully-subblocked-structure component defines the structure of a fully-subblocked block model.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

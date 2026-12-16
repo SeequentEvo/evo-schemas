@@ -1,6 +1,6 @@
 ---
 seoTitle: locations Component for Evo Schemas
-description: Review the locations component schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: The locations component represents a set of point coordinates in 3D space.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

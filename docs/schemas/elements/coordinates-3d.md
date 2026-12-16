@@ -1,6 +1,6 @@
 ---
 seoTitle: coordinates-3d Element for Evo Schemas
-description: Review the coordinates 3d element schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: A single point in 3D space, defined by x, y, and z coordinates.
 ---
 
 import SchemaUri from '@theme/SchemaUri';

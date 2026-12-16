@@ -1,6 +1,6 @@
 ---
 seoTitle: unstructured-grid Object for Evo Schemas
-description: Review the unstructured grid object schema for Geoscience Objects, supporting consistent data structures and reliable Seequent Evo workflows.
+description: Represents an unstructured grid where cells can have arbitrary shapes and sizes.
 ---
 
 import OverlineWithVersion from '@theme/OverlineWithVersion';
