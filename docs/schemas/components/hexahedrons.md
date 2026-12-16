@@ -1,3 +1,8 @@
+---
+seoTitle: hexahedrons Component for Evo Schemas
+description: The hexahedrons component defines a set of hexahedral (brick) cells by their vertices and connectivity.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/hexahedrons-1.2.0.md';
 

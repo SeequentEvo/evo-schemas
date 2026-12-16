@@ -1,3 +1,8 @@
+---
+seoTitle: vertices-2d Component for Evo Schemas
+description: The vertices-2d component stores a set of 2D vertex coordinates.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/vertices-2d-1.0.1.md';
 

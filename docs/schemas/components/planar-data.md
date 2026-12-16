@@ -1,3 +1,8 @@
+---
+seoTitle: planar-data Component for Evo Schemas
+description: The planar-data component associates planar orientation measurements (strike, dip) with spatial locations.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/planar-data-1.0.1.md';
 

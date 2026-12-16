@@ -1,3 +1,8 @@
+---
+seoTitle: geometry-part Component for Evo Schemas
+description: The geometry-part component describes a named part within a composite geometry, associating a section of shared geometry with metadata.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/geometry-part-1.0.1.md';
 

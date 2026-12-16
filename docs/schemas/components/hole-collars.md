@@ -1,3 +1,8 @@
+---
+seoTitle: hole-collars Component for Evo Schemas
+description: The hole-collars component represents the surface locations where drillholes begin.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/hole-collars-1.0.0.md';
 

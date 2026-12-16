@@ -1,3 +1,8 @@
+---
+seoTitle: triangle-mesh Object for Evo Schemas
+description: A discretization of a 3D domain into triangles.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/triangle-mesh-2.3.0.md';

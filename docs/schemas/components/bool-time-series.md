@@ -1,3 +1,8 @@
+---
+seoTitle: bool-time-series Component for Evo Schemas
+description: A boolean time-series attribute stores boolean values that vary over time.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/bool-time-series-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: bool-attribute Component for Evo Schemas
+description: A boolean attribute stores true/false values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/bool-attribute-1.1.0.md';
 

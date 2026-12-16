@@ -1,3 +1,8 @@
+---
+seoTitle: date-time-attribute Component for Evo Schemas
+description: A date-time attribute stores a range of timestamps.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/date-time-attribute-1.1.0.md';
 

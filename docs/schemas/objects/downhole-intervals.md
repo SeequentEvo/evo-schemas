@@ -1,3 +1,8 @@
+---
+seoTitle: downhole-intervals Object for Evo Schemas
+description: The downhole-intervals object captures the downhole geometry and data once desurveyed and possibly composited into target length intervals.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/downhole-intervals-1.3.0.md';

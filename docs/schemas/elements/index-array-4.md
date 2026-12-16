@@ -1,3 +1,8 @@
+---
+seoTitle: index-array-4 Element for Evo Schemas
+description: Array of index quadruplets (width = 4).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/index-array-4-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: base-object-properties Component for Evo Schemas
+description: The base-object-properties component defines properties common to all Geoscience Objects.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/base-object-properties-1.1.0.md';
 

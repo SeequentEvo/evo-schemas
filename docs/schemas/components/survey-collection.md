@@ -1,3 +1,8 @@
+---
+seoTitle: survey-collection Component for Evo Schemas
+description: The survey-collection component groups survey data into a collection with a collection number, type, identifier, and associated survey attributes.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/survey-collection-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: string-attribute Component for Evo Schemas
+description: A string attribute stores a list of string values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/string-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: category-attribute Component for Evo Schemas
+description: A category attribute assigns categorical labels to geometric elements.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/category-attribute-1.1.0.md';
 

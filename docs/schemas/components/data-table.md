@@ -1,3 +1,8 @@
+---
+seoTitle: data-table Component for Evo Schemas
+description: The data-table component represents a named table of attribute data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/data-table-1.2.0.md';
 

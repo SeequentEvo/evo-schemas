@@ -1,3 +1,8 @@
+---
+seoTitle: float-array-6 Element for Evo Schemas
+description: Array of 64-bit floating-point values with six values per row (N×6).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/float-array-6-1.0.1.md';
 

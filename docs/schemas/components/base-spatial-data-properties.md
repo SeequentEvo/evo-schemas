@@ -1,3 +1,8 @@
+---
+seoTitle: base-spatial-data-properties Component for Evo Schemas
+description: The base-spatial-data-properties component extends base-object-properties with fields required by all spatial data objects.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/base-spatial-data-properties-1.1.0.md';
 

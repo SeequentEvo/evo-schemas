@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-regular-structure Component for Evo Schemas
+description: The block-model-regular-structure component defines the structure of a regular (non-subblocked) block model.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-regular-structure-1.0.0.md';
 

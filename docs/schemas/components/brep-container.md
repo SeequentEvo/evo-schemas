@@ -1,3 +1,8 @@
+---
+seoTitle: brep-container Component for Evo Schemas
+description: The brep-container component stores a Boundary Representation (BRep) model along with its discretised form.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/brep-container-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: variogram-exponential-structure Component for Evo Schemas
+description: An exponential variogram model structure, used as a component of the variogram object.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/variogram-exponential-structure-1.1.0.md';
 

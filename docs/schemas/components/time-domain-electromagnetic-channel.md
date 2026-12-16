@@ -1,3 +1,8 @@
+---
+seoTitle: time-domain-electromagnetic-channel Component for Evo Schemas
+description: The time-domain-electromagnetic-channel component defines a single time channel (time gate) in a time-domain electromagnetic (TDEM) survey, including the time window and associated measurement parameters.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/time-domain-electromagnetic-channel-1.0.0.md';
 

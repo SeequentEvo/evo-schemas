@@ -1,3 +1,8 @@
+---
+seoTitle: one-of-attribute Component for Evo Schemas
+description: The one-of-attribute component is a discriminated union defining the set of attribute types that can be used within an attribute list.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/one-of-attribute-1.2.0.md';
 

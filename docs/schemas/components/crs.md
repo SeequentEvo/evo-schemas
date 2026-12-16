@@ -1,3 +1,8 @@
+---
+seoTitle: crs Component for Evo Schemas
+description: "The coordinate reference system (CRS) component specifies the spatial reference for an object's coordinate data."
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/crs-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: index-array-2 Element for Evo Schemas
+description: Array of index pairs (width = 2).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/index-array-2-1.0.1.md';
 

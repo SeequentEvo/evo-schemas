@@ -1,3 +1,8 @@
+---
+seoTitle: pointset Object for Evo Schemas
+description: The pointset object captures a set of points in space and their associated attributes.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/pointset-1.3.0.md';

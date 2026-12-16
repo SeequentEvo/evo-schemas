@@ -1,3 +1,8 @@
+---
+seoTitle: geological-model-meshes Object for Evo Schemas
+description: A collection of one or more meshes from a geological model, organized by folder.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/geological-model-meshes-2.2.0.md';

@@ -1,3 +1,8 @@
+---
+seoTitle: reversible-index Element for Evo Schemas
+description: An index reference to a geometry part with an optional reversal flag.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/reversible-index-1.0.0.md';
 

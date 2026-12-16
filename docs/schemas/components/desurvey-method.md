@@ -1,3 +1,8 @@
+---
+seoTitle: desurvey-method Component for Evo Schemas
+description: The desurvey-method component specifies the algorithm used to calculate 3D drillhole paths from survey measurements (azimuth and dip readings at measured depths).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/desurvey-method-1.0.0.md';
 

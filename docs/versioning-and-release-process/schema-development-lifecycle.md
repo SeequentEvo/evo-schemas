@@ -1,3 +1,8 @@
+---
+seoTitle: Schema Development Lifecycle Versioning And Release Process for Geoscience Objects
+description: The development of new Geoscience Object Schemas is a critical part of how Seequent Evo continues to evolve to support the Geoscience community.
+---
+
 import Alert from '@mui/material/Alert';
 
 # Schema Development Lifecycle

@@ -1,3 +1,8 @@
+---
+seoTitle: experimental-variogram Object for Evo Schemas
+description: The experimental-variogram object is used to capture spatial variability of univariate data across an area of interest.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/experimental-variogram-1.0.0.md';

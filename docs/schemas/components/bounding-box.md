@@ -1,3 +1,8 @@
+---
+seoTitle: bounding-box Component for Evo Schemas
+description: The bounding-box component defines the geographic extents of a spatial dataset as an axis-aligned box.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/bounding-box-1.0.1.md';
 

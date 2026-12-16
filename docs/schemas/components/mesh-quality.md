@@ -1,3 +1,8 @@
+---
+seoTitle: mesh-quality Component for Evo Schemas
+description: A set of quality guarantees associated with a mesh.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/mesh-quality-1.0.1.md';
 

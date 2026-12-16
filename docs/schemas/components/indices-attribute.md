@@ -1,3 +1,8 @@
+---
+seoTitle: indices-attribute Component for Evo Schemas
+description: An indices attribute stores index references to elements of a related object.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/indices-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: date-time-array Element for Evo Schemas
+description: Array of date-time values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/date-time-array-1.0.1.md';
 

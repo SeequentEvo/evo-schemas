@@ -1,3 +1,8 @@
+---
+seoTitle: nan-categorical Component for Evo Schemas
+description: The nan-categorical component defines values used to designate not-a-number (NaN) for integral data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/nan-categorical-1.0.1.md';
 

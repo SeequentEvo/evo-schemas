@@ -1,3 +1,8 @@
+---
+seoTitle: float-array-md Element for Evo Schemas
+description: Multi-dimensional array of 64-bit floating-point values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/float-array-md-1.0.1.md';
 

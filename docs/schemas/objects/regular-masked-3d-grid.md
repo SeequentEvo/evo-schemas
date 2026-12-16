@@ -1,3 +1,8 @@
+---
+seoTitle: regular-masked-3d-grid Object for Evo Schemas
+description: The regular-masked-3d-grid object captures the geometry and attributes of a regular grid with inactive cells.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/regular-masked-3d-grid-1.3.0.md';

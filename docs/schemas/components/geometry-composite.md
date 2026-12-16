@@ -1,3 +1,8 @@
+---
+seoTitle: geometry-composite Component for Evo Schemas
+description: The geometry-composite component groups multiple geometry types into a single composite.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/geometry-composite-1.0.1.md';
 

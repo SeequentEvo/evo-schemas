@@ -1,3 +1,8 @@
+---
+seoTitle: embedded-line-geometry Component for Evo Schemas
+description: The embedded-line-geometry component represents a set of polylines composed of straight line segments.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/embedded-line-geometry-1.0.0.md';
 

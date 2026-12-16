@@ -1,3 +1,8 @@
+---
+seoTitle: variogram-gaussian-structure Component for Evo Schemas
+description: A Gaussian variogram model structure, used as a component of the variogram object.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/variogram-gaussian-structure-1.1.0.md';
 

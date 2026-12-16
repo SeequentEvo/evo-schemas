@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-flexible-structure Component for Evo Schemas
+description: The block-model-flexible-structure component defines the structure of a flexibly-subblocked block model.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-flexible-structure-1.0.0.md';
 

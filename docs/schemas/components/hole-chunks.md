@@ -1,3 +1,8 @@
+---
+seoTitle: hole-chunks Component for Evo Schemas
+description: The hole-chunks component associates rows of segment and attribute tables with specific drillholes.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/hole-chunks-1.0.0.md';
 

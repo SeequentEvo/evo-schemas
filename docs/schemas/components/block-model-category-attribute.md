@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-category-attribute Component for Evo Schemas
+description: A block model category attribute extends the categorical attribute system for use with block model data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-category-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: base-attribute Component for Evo Schemas
+description: The base-attribute component defines the three properties common to all attribute types.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/base-attribute-1.0.0.md';
 

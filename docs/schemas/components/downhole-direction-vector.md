@@ -1,3 +1,8 @@
+---
+seoTitle: downhole-direction-vector Component for Evo Schemas
+description: The downhole-direction-vector component represents the direction and length of a downhole segment.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/downhole-direction-vector-1.0.0.md';
 

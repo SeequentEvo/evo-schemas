@@ -1,3 +1,8 @@
+---
+seoTitle: interval-table Component for Evo Schemas
+description: The interval-table component represents a table of interval data, combining from-to ranges with associated attributes.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/interval-table-1.2.0.md';
 

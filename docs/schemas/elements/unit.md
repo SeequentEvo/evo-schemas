@@ -1,3 +1,8 @@
+---
+seoTitle: unit Element for Evo Schemas
+description: Defines physical measurement units as a string enum with 125+ supported unit categories, each corresponding to a physical dimension.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import Alert from '@mui/material/Alert';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: lengths Component for Evo Schemas
+description: The lengths component stores an array of scalar length values representing layer thicknesses.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/lengths-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-variable-octree-structure Component for Evo Schemas
+description: The block-model-variable-octree-structure component defines the structure of a variable-octree subblocked model.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-variable-octree-structure-1.0.0.md';
 

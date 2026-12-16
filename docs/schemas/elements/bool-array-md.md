@@ -1,3 +1,8 @@
+---
+seoTitle: bool-array-md Element for Evo Schemas
+description: Multi-dimensional array of boolean values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/bool-array-md-1.0.1.md';
 

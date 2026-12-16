@@ -1,3 +1,8 @@
+---
+seoTitle: category-ensemble Component for Evo Schemas
+description: The category-ensemble component stores an ensemble of categorical realisations.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/category-ensemble-1.1.0.md';
 

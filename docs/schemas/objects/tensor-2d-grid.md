@@ -1,3 +1,8 @@
+---
+seoTitle: tensor-2d-grid Object for Evo Schemas
+description: Represents a two-dimensional tensor grid where cells may have different sizes.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/tensor-2d-grid-1.3.0.md';

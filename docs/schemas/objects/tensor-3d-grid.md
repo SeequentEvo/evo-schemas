@@ -1,3 +1,8 @@
+---
+seoTitle: tensor-3d-grid Object for Evo Schemas
+description: Represents a three-dimensional tensor grid where cells may have different sizes.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/tensor-3d-grid-1.3.0.md';

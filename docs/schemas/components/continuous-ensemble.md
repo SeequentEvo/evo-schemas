@@ -1,3 +1,8 @@
+---
+seoTitle: continuous-ensemble Component for Evo Schemas
+description: The continuous-ensemble component stores an ensemble of continuous-valued realisations.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/continuous-ensemble-1.1.0.md';
 

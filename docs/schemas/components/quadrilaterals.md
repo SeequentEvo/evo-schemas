@@ -1,3 +1,8 @@
+---
+seoTitle: quadrilaterals Component for Evo Schemas
+description: The quadrilaterals component defines a set of quadrilateral cells by their vertices and connectivity.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/quadrilaterals-1.2.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: index-array-1 Element for Evo Schemas
+description: Array of single index values (width = 1).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/index-array-1-1.0.1.md';
 

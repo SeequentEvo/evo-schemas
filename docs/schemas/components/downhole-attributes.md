@@ -1,3 +1,8 @@
+---
+seoTitle: downhole-attributes Component for Evo Schemas
+description: The downhole-attributes component represents attributes associated with downhole locations, including the indices, counts, and offsets into locations and attribute tables.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/downhole-attributes-1.0.0.md';
 

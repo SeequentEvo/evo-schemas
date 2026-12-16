@@ -1,3 +1,8 @@
+---
+seoTitle: index-array-8 Element for Evo Schemas
+description: Array of index octuplets (width = 8).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/index-array-8-1.0.1.md';
 

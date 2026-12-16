@@ -1,3 +1,8 @@
+---
+seoTitle: intervals Component for Evo Schemas
+description: The intervals component defines a set of ranges between pairs of numbers, typically representing depth or distance intervals along a drillhole or survey line.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/intervals-1.0.1.md';
 

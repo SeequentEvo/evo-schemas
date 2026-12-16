@@ -1,3 +1,8 @@
+---
+seoTitle: survey-attribute-definition Component for Evo Schemas
+description: The survey-attribute-definition component defines common properties for attributes in survey data, including the attribute name, spatial offset, and description.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/survey-attribute-definition-1.0.1.md';
 

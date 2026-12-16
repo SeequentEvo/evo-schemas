@@ -1,3 +1,8 @@
+---
+seoTitle: bool-array-1 Element for Evo Schemas
+description: Array of boolean values with one value per row (N×1).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/bool-array-1-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: geophysical-records-1d Object for Evo Schemas
+description: The geophysical-records-1d object captures physical properties related to 1D geophysical records.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/geophysical-records-1d-1.3.0.md';

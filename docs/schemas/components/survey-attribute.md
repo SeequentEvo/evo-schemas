@@ -1,3 +1,8 @@
+---
+seoTitle: survey-attribute Component for Evo Schemas
+description: A survey attribute stores a list of values corresponding to survey data points.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/survey-attribute-1.0.1.md';
 

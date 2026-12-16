@@ -1,3 +1,8 @@
+---
+seoTitle: binary-blob Element for Evo Schemas
+description: Reference to binary data storage.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/binary-blob-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: resistivity-ip-line Component for Evo Schemas
+description: The resistivity-ip-line component represents a single line of resistivity-IP survey data, including electrode positions, measurements, and associated attributes.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/resistivity-ip-line-1.1.0.md';
 

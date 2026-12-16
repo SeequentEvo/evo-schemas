@@ -1,3 +1,8 @@
+---
+seoTitle: integer-array-2 Element for Evo Schemas
+description: Array of integer values with two values per row (N×2).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 
 # integer-array-2

@@ -1,3 +1,8 @@
+---
+seoTitle: non-parametric-continuous-cumulative-distribution Object for Evo Schemas
+description: The non-parametric-continuous-cumulative-distribution object captures the statistical cumulative distribution function (CDF) of a property.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/non-parametric-continuous-cumulative-distribution-1.2.0.md';

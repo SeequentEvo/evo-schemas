@@ -1,3 +1,8 @@
+---
+seoTitle: regular-3d-grid Object for Evo Schemas
+description: Represents a regularly-sampled three-dimensional grid (i.e., image) and data attached to the cells and vertices.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/regular-3d-grid-1.3.0.md';

@@ -1,3 +1,8 @@
+---
+seoTitle: lines-2d-indices Component for Evo Schemas
+description: The lines-2d-indices component describes endpoints for 2D line segments.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/lines-2d-indices-1.0.1.md';
 

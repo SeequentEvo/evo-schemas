@@ -1,3 +1,8 @@
+---
+seoTitle: lines-3d-indices Component for Evo Schemas
+description: The lines-3d-indices component describes endpoints for 3D line segments.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/lines-3d-indices-1.0.1.md';
 

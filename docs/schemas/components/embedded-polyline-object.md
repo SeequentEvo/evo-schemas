@@ -1,3 +1,8 @@
+---
+seoTitle: embedded-polyline-object Component for Evo Schemas
+description: The embedded-polyline-object component represents a named polyline/polygon object that references parts within an embedded-line-geometry.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/embedded-polyline-object-1.0.0.md';
 

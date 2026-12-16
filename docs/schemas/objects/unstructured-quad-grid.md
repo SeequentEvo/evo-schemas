@@ -1,3 +1,8 @@
+---
+seoTitle: unstructured-quad-grid Object for Evo Schemas
+description: Represents an unstructured grid where cells are quadrilaterals.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/unstructured-quad-grid-1.3.0.md';

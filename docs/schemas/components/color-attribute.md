@@ -1,3 +1,8 @@
+---
+seoTitle: color-attribute Component for Evo Schemas
+description: A colour attribute stores colour values encoded as ABGR integers.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/color-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: geological-sections Object for Evo Schemas
+description: The geological-sections schema is used to store geology as a set of planar cross sections.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/geological-sections-1.2.0.md';

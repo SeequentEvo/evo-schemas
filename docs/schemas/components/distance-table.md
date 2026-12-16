@@ -1,3 +1,8 @@
+---
+seoTitle: distance-table Component for Evo Schemas
+description: The distance-table component represents a table of distance-based data, associating measured distances with attribute values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/distance-table-1.2.0.md';
 

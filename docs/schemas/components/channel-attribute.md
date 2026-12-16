@@ -1,3 +1,8 @@
+---
+seoTitle: channel-attribute Component for Evo Schemas
+description: The channel-attribute component stores data for a single channel in a multi-channel geophysical survey.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/channel-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: resistivity-ip-plpl-configuration-properties Component for Evo Schemas
+description: Configuration properties for pole-pole electrode arrangements in resistivity-IP surveys.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/resistivity-ip-plpl-configuration-properties-1.0.0.md';
 

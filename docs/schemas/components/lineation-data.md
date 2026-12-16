@@ -1,3 +1,8 @@
+---
+seoTitle: lineation-data Component for Evo Schemas
+description: The lineation-data component associates lineation orientation measurements with spatial locations.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/lineation-data-1.0.1.md';
 

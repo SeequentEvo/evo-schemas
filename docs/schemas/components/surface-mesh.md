@@ -1,3 +1,8 @@
+---
+seoTitle: surface-mesh Component for Evo Schemas
+description: The surface-mesh component describes a triangulated surface mesh.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/surface-mesh-1.0.1.md';
 

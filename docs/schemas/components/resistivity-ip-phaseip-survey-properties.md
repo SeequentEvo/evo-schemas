@@ -1,3 +1,8 @@
+---
+seoTitle: resistivity-ip-phaseip-survey-properties Component for Evo Schemas
+description: Survey properties specific to Phase Induced Polarization (PHASEIP) resistivity-IP surveys.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/resistivity-ip-phaseip-survey-properties-1.0.0.md';
 

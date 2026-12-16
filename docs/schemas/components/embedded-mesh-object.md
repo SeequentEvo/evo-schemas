@@ -1,3 +1,8 @@
+---
+seoTitle: embedded-mesh-object Component for Evo Schemas
+description: The embedded-mesh-object component represents a named mesh object that references parts within an embedded-triangulated-mesh.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/embedded-mesh-object-1.0.0.md';
 

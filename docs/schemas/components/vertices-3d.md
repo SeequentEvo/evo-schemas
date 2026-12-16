@@ -1,3 +1,8 @@
+---
+seoTitle: vertices-3d Component for Evo Schemas
+description: The vertices-3d component stores a set of 3D vertex coordinates.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/vertices-3d-1.0.1.md';
 

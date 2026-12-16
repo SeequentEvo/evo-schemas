@@ -1,3 +1,8 @@
+---
+seoTitle: resistivity-ip Object for Evo Schemas
+description: A resistivity-IP object represents geolocated, time-stamped resistivity and induced polarization (IP) survey data.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/resistivity-ip-1.1.0.md';

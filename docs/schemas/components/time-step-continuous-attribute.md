@@ -1,3 +1,8 @@
+---
+seoTitle: time-step-continuous-attribute Component for Evo Schemas
+description: The time-step-continuous-attribute component represents a time step defined as elapsed time since a start time, with associated continuous (floating-point) values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/time-step-continuous-attribute-1.1.0.md';
 

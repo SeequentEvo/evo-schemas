@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-attribute Component for Evo Schemas
+description: A block model attribute extends the standard attribute system for use with block model data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-attribute-1.3.0.md';
 

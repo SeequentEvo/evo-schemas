@@ -1,3 +1,8 @@
+---
+seoTitle: time-domain-electromagnetic Object for Evo Schemas
+description: A time-domain electromagnetic (TDEM) object represents geolocated, time-stamped TDEM survey data.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/time-domain-electromagnetic-1.1.0.md';

@@ -1,3 +1,8 @@
+---
+seoTitle: material Component for Evo Schemas
+description: Material associated with volumes or surfaces.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/material-1.0.1.md';
 

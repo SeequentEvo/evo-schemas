@@ -1,3 +1,8 @@
+---
+seoTitle: ellipsoid Component for Evo Schemas
+description: The ellipsoid component specifies a single ellipsoid definition, used to describe anisotropy in geostatistical models.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/ellipsoid-1.1.0.md';
 

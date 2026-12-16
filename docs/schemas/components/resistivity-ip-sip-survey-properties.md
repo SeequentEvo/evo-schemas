@@ -1,3 +1,8 @@
+---
+seoTitle: resistivity-ip-sip-survey-properties Component for Evo Schemas
+description: Survey properties specific to Spectral Induced Polarization (SIP) resistivity-IP surveys.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/resistivity-ip-sip-survey-properties-1.0.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: attribute-list-property Component for Evo Schemas
+description: The attribute-list-property component wraps the one-of-attribute array into a named attributes property.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/attribute-list-property-1.2.0.md';
 

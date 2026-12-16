@@ -1,3 +1,8 @@
+---
+seoTitle: block-model-fully-subblocked-structure Component for Evo Schemas
+description: The block-model-fully-subblocked-structure component defines the structure of a fully-subblocked block model.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/block-model-fully-subblocked-structure-1.0.0.md';
 

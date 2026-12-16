@@ -1,3 +1,8 @@
+---
+seoTitle: local-ellipsoids Object for Evo Schemas
+description: The local-ellipsoids object captures a set of spatially located ellipsoids.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/local-ellipsoids-1.3.0.md';

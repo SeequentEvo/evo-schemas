@@ -1,3 +1,8 @@
+---
+seoTitle: category-attribute-description Component for Evo Schemas
+description: The category-attribute-description component provides general metadata for a categorical attribute.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/category-attribute-description-1.0.1.md';
 

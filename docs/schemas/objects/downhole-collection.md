@@ -1,3 +1,8 @@
+---
+seoTitle: downhole-collection Object for Evo Schemas
+description: This documentation provides a comprehensive guide to the JSON schema for downhole collection geoscience objects.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/downhole-collection-1.3.0.md';

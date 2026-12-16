@@ -1,3 +1,8 @@
+---
+seoTitle: triangles Component for Evo Schemas
+description: The triangles component defines a set of triangles by their vertices and connectivity.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/triangles-1.2.0.md';
 

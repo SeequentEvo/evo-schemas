@@ -1,3 +1,8 @@
+---
+seoTitle: design-geometry Object for Evo Schemas
+description: A design geometry describes either a 2D planar or 3D geometry suitable for use in a numerical model.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/design-geometry-1.1.0.md';

@@ -1,3 +1,8 @@
+---
+seoTitle: survey-line Component for Evo Schemas
+description: The survey-line component defines a survey line — a spatial path along which geophysical measurements were collected.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/survey-line-1.1.0.md';
 

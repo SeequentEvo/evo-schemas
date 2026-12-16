@@ -1,3 +1,8 @@
+---
+seoTitle: integer-array-3 Element for Evo Schemas
+description: Array of integer values with three values per row (N×3).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 
 # integer-array-3

@@ -1,3 +1,8 @@
+---
+seoTitle: nan-continuous Component for Evo Schemas
+description: The nan-continuous component defines values used to designate not-a-number (NaN) for floating-point data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/nan-continuous-1.0.1.md';
 

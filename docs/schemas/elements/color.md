@@ -1,3 +1,8 @@
+---
+seoTitle: color Element for Evo Schemas
+description: A single 32-bit colour value stored as an unsigned integer.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/color-1.0.1.md';
 

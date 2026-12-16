@@ -1,3 +1,8 @@
+---
+seoTitle: fiducial-description Component for Evo Schemas
+description: The fiducial-description component defines a fiducial — a value that uniquely describes data acquired at a specific instance along a survey line.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/fiducial-description-1.0.1.md';
 

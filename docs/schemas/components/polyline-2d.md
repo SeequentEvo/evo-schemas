@@ -1,3 +1,8 @@
+---
+seoTitle: polyline-2d Component for Evo Schemas
+description: The polyline-2d component describes a 2D polyline, defined as a contiguous sequence of vertices.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/polyline-2d-1.0.1.md';
 

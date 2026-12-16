@@ -1,3 +1,8 @@
+---
+seoTitle: index-array-3 Element for Evo Schemas
+description: Array of index triplets (width = 3).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/index-array-3-1.0.1.md';
 

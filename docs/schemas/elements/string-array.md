@@ -1,3 +1,8 @@
+---
+seoTitle: string-array Element for Evo Schemas
+description: Array of string values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/string-array-1.0.1.md';
 

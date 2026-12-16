@@ -1,3 +1,8 @@
+---
+seoTitle: embedded-triangulated-mesh Component for Evo Schemas
+description: The embedded-triangulated-mesh component represents a triangulated mesh that can be decomposed into parts.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/embedded-triangulated-mesh-2.1.0.md';
 

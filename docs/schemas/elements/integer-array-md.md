@@ -1,3 +1,8 @@
+---
+seoTitle: integer-array-md Element for Evo Schemas
+description: Multi-dimensional array of integer values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/integer-array-md-1.0.1.md';
 

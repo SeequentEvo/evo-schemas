@@ -1,3 +1,8 @@
+---
+seoTitle: category-time-series Component for Evo Schemas
+description: A category time-series attribute stores categorical values that vary over time.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/category-time-series-1.1.0.md';
 

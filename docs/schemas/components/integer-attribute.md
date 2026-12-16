@@ -1,3 +1,8 @@
+---
+seoTitle: integer-attribute Component for Evo Schemas
+description: An integer attribute stores a range of integer values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/integer-attribute-1.1.0.md';
 

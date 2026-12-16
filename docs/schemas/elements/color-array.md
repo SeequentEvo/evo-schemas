@@ -1,3 +1,8 @@
+---
+seoTitle: color-array Element for Evo Schemas
+description: Array of 32-bit colour values stored as unsigned 32-bit integers.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/color-array-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: drilling-campaign Object for Evo Schemas
+description: This documentation provides a comprehensive guide to the JSON schema for drilling campaign geoscience objects.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/drilling-campaign-1.0.0.md';

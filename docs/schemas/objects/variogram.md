@@ -1,3 +1,8 @@
+---
+seoTitle: variogram Object for Evo Schemas
+description: The variogram object captures the parameters of variogram models as used in geostatistical analysis and modelling.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/variogram-1.2.0.md';

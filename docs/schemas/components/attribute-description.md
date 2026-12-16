@@ -1,3 +1,8 @@
+---
+seoTitle: attribute-description Component for Evo Schemas
+description: The attribute-description component provides general metadata for a continuous attribute.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/attribute-description-1.1.0.md';
 

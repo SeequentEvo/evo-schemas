@@ -1,3 +1,8 @@
+---
+seoTitle: tetrahedra Component for Evo Schemas
+description: The tetrahedra component defines a set of tetrahedral cells by their vertices and connectivity.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/tetrahedra-1.2.0.md';
 

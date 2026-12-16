@@ -1,3 +1,8 @@
+---
+seoTitle: polyline-3d Component for Evo Schemas
+description: The polyline-3d component describes a 3D polyline, defined as a contiguous sequence of vertices.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/polyline-3d-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: continuous-attribute Component for Evo Schemas
+description: A continuous attribute stores a range of floating-point values.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/continuous-attribute-1.1.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: coordinates-3d Element for Evo Schemas
+description: A single point in 3D space, defined by x, y, and z coordinates.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/coordinates-3d-1.0.0.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: locations Component for Evo Schemas
+description: The locations component represents a set of point coordinates in 3D space.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/locations-1.0.1.md';
 

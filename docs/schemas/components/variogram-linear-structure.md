@@ -1,3 +1,8 @@
+---
+seoTitle: variogram-linear-structure Component for Evo Schemas
+description: A linear variogram model structure, used as a component of the variogram object.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/variogram-linear-structure-1.1.0.md';
 

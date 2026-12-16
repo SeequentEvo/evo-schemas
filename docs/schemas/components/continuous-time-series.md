@@ -1,3 +1,8 @@
+---
+seoTitle: continuous-time-series Component for Evo Schemas
+description: A continuous time-series attribute stores floating-point values that vary over time.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/continuous-time-series-1.1.0.md';
 

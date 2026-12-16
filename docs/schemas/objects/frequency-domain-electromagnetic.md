@@ -1,3 +1,8 @@
+---
+seoTitle: frequency-domain-electromagnetic Object for Evo Schemas
+description: The frequency-domain-electromagnetic object captures the properties and measurements related to frequency domain electromagnetic surveys.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/frequency-domain-electromagnetic-1.1.0.md';

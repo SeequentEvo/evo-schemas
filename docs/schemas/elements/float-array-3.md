@@ -1,3 +1,8 @@
+---
+seoTitle: float-array-3 Element for Evo Schemas
+description: Array of 64-bit floating-point values with three values per row (N×3).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/float-array-3-1.0.1.md';
 

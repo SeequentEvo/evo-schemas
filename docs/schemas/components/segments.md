@@ -1,3 +1,8 @@
+---
+seoTitle: segments Component for Evo Schemas
+description: The segments component defines a set of line segments by pairs of vertex indices.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/segments-1.2.0.md';
 

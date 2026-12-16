@@ -1,3 +1,8 @@
+---
+seoTitle: rotation Component for Evo Schemas
+description: Rotation in 3D space described by 3 in-plane rotations, all rotating clockwise about the Z, then X, and finally Z axes.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/rotation-1.1.0.md';
 

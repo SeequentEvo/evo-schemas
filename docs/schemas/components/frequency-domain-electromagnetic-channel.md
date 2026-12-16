@@ -1,3 +1,8 @@
+---
+seoTitle: frequency-domain-electromagnetic-channel Component for Evo Schemas
+description: The frequency-domain-electromagnetic-channel component defines a single frequency channel in a frequency-domain electromagnetic (FDEM) survey, including the operating frequency and associated measurement parameters.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/frequency-domain-electromagnetic-channel-1.0.0.md';
 

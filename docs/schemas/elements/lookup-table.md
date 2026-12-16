@@ -1,3 +1,8 @@
+---
+seoTitle: lookup-table Element for Evo Schemas
+description: A key-value mapping from integer keys to string values, stored as binary data.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/elements/lookup-table-1.0.1.md';
 

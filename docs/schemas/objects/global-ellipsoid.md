@@ -1,3 +1,8 @@
+---
+seoTitle: global-ellipsoid Object for Evo Schemas
+description: The global-ellipsoid object captures the parameters of an ellipsoid.
+---
+
 import OverlineWithVersion from '@theme/OverlineWithVersion';
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/objects/global-ellipsoid-1.2.0.md';

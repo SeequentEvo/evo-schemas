@@ -1,3 +1,8 @@
+---
+seoTitle: lineage Component for Evo Schemas
+description: The lineage component records provenance information for a Geoscience Object, describing how the object was created and what data sources contributed to it.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/lineage-1.0.0.md';
 import Alert from '@mui/material/Alert';

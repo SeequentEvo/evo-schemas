@@ -1,3 +1,8 @@
+---
+seoTitle: cumulative-distribution-function Component for Evo Schemas
+description: The cumulative-distribution-function component represents a non-parametric cumulative distribution function (CDF).
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/cumulative-distribution-function-1.0.1.md';
 

@@ -1,3 +1,8 @@
+---
+seoTitle: category-data Component for Evo Schemas
+description: The category-data component defines the lookup-table structure used by category-attribute.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/category-data-1.0.1.md';
 

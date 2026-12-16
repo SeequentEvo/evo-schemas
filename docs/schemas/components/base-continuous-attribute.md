@@ -1,3 +1,8 @@
+---
+seoTitle: base-continuous-attribute Component for Evo Schemas
+description: The base-continuous-attribute component extends base-attribute with an optional attribute_description property (via attribute-description) that provides metadata such as discipline, unit, and scale.
+---
+
 import SchemaUri from '@theme/SchemaUri';
 import FlatProperties from '../generated/flatmd/components/base-continuous-attribute-1.1.0.md';
 
